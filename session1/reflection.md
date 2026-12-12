@@ -9,5 +9,5 @@
 | Working directory & staging area | Edit files locally and select exact changes before recording a snapshot | `git status`, `git add README.md` |
 | Commit & history graph | Save immutable snapshots and inspect branch/commit relationships | `git commit -m "..."`, `git log --oneline --graph --all` |
 | Branching & merging | Isolate work on a branch and integrate changes into `main` | `git switch -c session1-notes`, `git merge session1-notes` |
-| Undoing unstaged edits | Discard un-staged working-tree edits back to the last commit | `git restore README.md` | 
+| Undoing unstaged edits | Discard unstaged working-tree edits back to the last commit | `git restore README.md` |
 | Remote (`origin`) & clone | Sync local history with GitHub and download a copy elsewhere | `git push -u origin main`, `git clone <url>` |
